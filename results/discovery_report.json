@@ -1,0 +1,11 @@
+[
+  {
+    "rank": 1,
+    "fitness": 0.993,
+    "tree": "rbpass(rbpass(slh(bpass(bpass(bpass(arr))))))",
+    "validation_correctness": 0.51,
+    "is_novel": false,
+    "nearest_known": "bubble_sort",
+    "novelty_distance": 0.0
+  }
+]
